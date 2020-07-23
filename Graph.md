@@ -8,3 +8,10 @@ Graph data structures are going to mimic closer for ABM type models and interact
 
 ### Adjacency List
 Think a Map of Linked List where the Key is the id of the node and the pointer is to the "nearest" connection(this part will still have to be figured out). The major advantage of this approach is that Traits, Smart Pointers, and Channels will easily be much more compatible with the Adjacency List model than a two-dimensional vector where typings will quickly become an issue.
+
+#### Test Plans
+1. Going to start with a basic linked list
+1. Make into a doubly-linked list
+1. Put these lists into Hash Map of some sort (maybe Rust has a built-in map?)
+1. Create query functions around the Hash Map
+1. Create mutation functions within relationships of components within a Hash Map.
